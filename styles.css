@@ -1,0 +1,1997 @@
+/*
+  CSS Animation Gallery - Styles
+  Pure CSS animations, transitions, keyframes, and visual effects.
+
+  Author: Molla Samser
+  Website: https://rskworld.in
+  Email: help@rskworld.in
+  Support: support@rskworld.in
+  Phone: +91 93305 39277
+  Address: Nutanhat, Mongolkote, Purba Burdwan, West Bengal, India, 713147
+  Year: 2026
+  © rskworld.in - Free Programming Resources & Source Code
+*/
+
+/* ========== Base & Variables - rskworld.in 2026 ========== */
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0284c7;
+  --accent: #8b5cf6;
+  --bg-dark: #0f172a;
+  --bg-card: #1e293b;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --radius: 12px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+  --transition-slow: 0.5s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ========== Header - Molla Samser | rskworld.in ========== */
+.site-header {
+  background: linear-gradient(135deg, var(--bg-card) 0%, #334155 100%);
+  padding: 2rem 0;
+  text-align: center;
+  border-bottom: 2px solid var(--primary);
+  box-shadow: var(--shadow);
+}
+
+.logo {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.tagline a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.tagline a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Quick nav - smooth scroll targets - rskworld.in */
+.quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.quick-nav a {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: 6px;
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.quick-nav a:hover,
+.quick-nav a.active {
+  color: var(--primary);
+  background: rgba(14, 165, 233, 0.15);
+}
+
+/* Back to top - rskworld.in */
+.back-to-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: #fff;
+  background: var(--primary);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s, visibility 0.25s, transform 0.25s, background 0.2s;
+  z-index: 100;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--accent);
+}
+
+/* Section description - rskworld.in */
+.section-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: -0.5rem 0 1rem 1rem;
+}
+
+.section-desc code {
+  padding: 0.15rem 0.4rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+/* ========== Main Content & Sections - rskworld.in ========== */
+.main-content {
+  padding: 3rem 0;
+}
+
+.gallery-section {
+  margin-bottom: 4rem;
+}
+
+.section-title {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 4px solid var(--primary);
+  color: var(--text);
+}
+
+.animation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+/* ========== Bootstrap-style: Implement section & copy-paste demos - rskworld.in ========== */
+.implement-section {
+  margin-bottom: 3rem;
+}
+
+.implement-steps {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.implement-steps p {
+  margin-bottom: 0.75rem;
+  color: var(--text);
+}
+
+.code-wrap {
+  position: relative;
+  margin: 0.75rem 0 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0c1222;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.code-wrap pre {
+  margin: 0;
+  padding: 1rem 3.5rem 1rem 1rem;
+  overflow-x: auto;
+}
+
+.code-wrap code {
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 0.9rem;
+  color: #7dd3fc;
+}
+
+.component-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.component-demo {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.component-name {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.demo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.demo-preview {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.demo-code {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0c1222;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.demo-code pre {
+  margin: 0;
+  padding: 1rem 3.25rem 1rem 1rem;
+  overflow-x: auto;
+}
+
+.demo-code code {
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 0.8rem;
+  color: #7dd3fc;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.btn-copy {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: rgba(14, 165, 233, 0.15);
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.btn-copy:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-copy.copied {
+  background: #10b981;
+  border-color: #10b981;
+  color: #fff;
+}
+
+.card-mini {
+  min-height: auto;
+  padding: 1rem 1.5rem;
+}
+
+/* Standalone components (when pasted without .card parent) - Molla Samser | rskworld.in */
+.gradient-shift-standalone {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  background: linear-gradient(270deg, var(--primary), var(--accent), #ec4899, var(--primary));
+  background-size: 300% 300%;
+  animation: gradientMove 4s ease infinite;
+  color: #fff;
+  font-weight: 600;
+}
+
+.flip-standalone {
+  min-height: 100px;
+}
+
+.flip-standalone .flip-inner {
+  height: 100px;
+}
+
+.transition-color .transition-inner,
+.transition-color .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary);
+  border-radius: 8px;
+  transition: background var(--transition-normal);
+}
+
+.transition-color:hover .transition-inner,
+.transition-color:hover .card-inner {
+  background: var(--accent);
+}
+
+.transition-transform .transition-inner,
+.transition-transform .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary-dark);
+  border-radius: 8px;
+  transition: transform var(--transition-normal);
+  color: #fff;
+}
+
+.transition-transform:hover .transition-inner,
+.transition-transform:hover .card-inner {
+  transform: skewX(-5deg) scale(1.05);
+}
+
+.transition-opacity .transition-inner,
+.transition-opacity .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--accent);
+  border-radius: 8px;
+  transition: opacity var(--transition-normal);
+  color: #fff;
+}
+
+.transition-opacity:hover .transition-inner,
+.transition-opacity:hover .card-inner {
+  opacity: 0.5;
+}
+
+.ripple-effect .ripple-inner,
+.ripple-effect .card-inner {
+  position: relative;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.ripple-effect .ripple-inner::after,
+.ripple-effect .card-inner::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 50%;
+  transition: transform 0.5s ease;
+}
+
+.ripple-effect:hover .ripple-inner::after,
+.ripple-effect:hover .card-inner::after {
+  transform: translate(-50%, -50%) scale(2);
+}
+
+/* ========== Cards Base - Author: Molla Samser ========== */
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.card .icon {
+  font-size: 2rem;
+}
+
+/* ========== Loading Animations - rskworld.in 2026 ========== */
+
+/* Spinner - keyframes */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(14, 165, 233, 0.2);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* Dots loader - keyframes */
+@keyframes dotBounce {
+  0%, 80%, 100% {
+    transform: scale(0.8);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+.dots-loader {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.dots-loader span {
+  width: 10px;
+  height: 10px;
+  background: var(--primary);
+  border-radius: 50%;
+  animation: dotBounce 1.2s ease-in-out infinite;
+}
+
+.dots-loader span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.dots-loader span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* Pulse loader */
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.6);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+.pulse-loader {
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  border-radius: 50%;
+  animation: pulseRing 1.2s ease-out infinite;
+}
+
+/* Ring loader */
+@keyframes ringRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ring-loader {
+  width: 44px;
+  height: 44px;
+  border: 3px solid transparent;
+  border-top-color: var(--accent);
+  border-right-color: var(--accent);
+  border-radius: 50%;
+  animation: ringRotate 0.9s linear infinite;
+}
+
+/* Bar loader - rskworld.in */
+@keyframes barLoad {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  51% {
+    transform-origin: right;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+}
+
+.bar-loader {
+  width: 120px;
+  height: 6px;
+  background: rgba(14, 165, 233, 0.2);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-loader::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 3px;
+  animation: barLoad 1.5s ease-in-out infinite;
+}
+
+/* Skeleton loader */
+@keyframes skeletonShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-loader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100px;
+}
+
+.skeleton-loader span {
+  height: 10px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.08) 25%,
+    rgba(255, 255, 255, 0.18) 50%,
+    rgba(255, 255, 255, 0.08) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.2s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+.skeleton-loader span:nth-child(2) {
+  width: 80%;
+}
+
+.skeleton-loader span:nth-child(3) {
+  width: 60%;
+}
+
+/* Dual ring */
+@keyframes dualRing {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.dual-ring {
+  width: 40px;
+  height: 40px;
+  border: 3px solid transparent;
+  border-top-color: var(--primary);
+  border-bottom-color: var(--accent);
+  border-radius: 50%;
+  animation: dualRing 1s linear infinite;
+}
+
+/* Circle dash - rskworld.in */
+@keyframes circleDash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.circle-dash {
+  width: 40px;
+  height: 40px;
+  border: 3px solid transparent;
+  border-top-color: var(--primary);
+  border-right-color: var(--accent);
+  border-radius: 50%;
+  animation: ringRotate 0.8s linear infinite;
+}
+
+/* Square flip */
+@keyframes squareFlip {
+  0% {
+    transform: perspective(120px) rotateX(0) rotateY(0);
+  }
+  50% {
+    transform: perspective(120px) rotateX(-180deg) rotateY(0);
+  }
+  100% {
+    transform: perspective(120px) rotateX(-180deg) rotateY(-180deg);
+  }
+}
+
+.square-flip {
+  width: 32px;
+  height: 32px;
+  background: var(--primary);
+  animation: squareFlip 1.2s ease-in-out infinite;
+}
+
+/* Dot stretch */
+@keyframes dotStretch {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.dot-stretch {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}
+
+.dot-stretch span {
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: dotStretch 1.2s ease-in-out infinite;
+}
+
+.dot-stretch span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.dot-stretch span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot-stretch span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Bouncing bars - rskworld.in */
+@keyframes barBounce {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1); }
+}
+
+.bouncing-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 32px;
+}
+
+.bouncing-bars span {
+  width: 5px;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 2px;
+  animation: barBounce 0.8s ease-in-out infinite;
+}
+
+.bouncing-bars span:nth-child(1) { animation-delay: 0s; }
+.bouncing-bars span:nth-child(2) { animation-delay: 0.1s; }
+.bouncing-bars span:nth-child(3) { animation-delay: 0.2s; }
+.bouncing-bars span:nth-child(4) { animation-delay: 0.3s; }
+.bouncing-bars span:nth-child(5) { animation-delay: 0.4s; }
+
+/* ========== Hover Effects - rskworld.in ========== */
+.hover-scale {
+  transition: transform var(--transition-normal);
+}
+
+.hover-scale:hover {
+  transform: scale(1.08);
+}
+
+.hover-lift {
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(14, 165, 233, 0.25);
+}
+
+.hover-rotate {
+  transition: transform var(--transition-normal);
+}
+
+.hover-rotate:hover {
+  transform: rotate(5deg);
+}
+
+.hover-glow {
+  transition: box-shadow var(--transition-normal);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 30px rgba(139, 92, 246, 0.6);
+}
+
+.hover-slide {
+  transition: transform var(--transition-normal);
+  overflow: hidden;
+}
+
+.hover-slide:hover {
+  transform: translateY(-6px);
+}
+
+.hover-slide .card-inner {
+  transition: transform var(--transition-normal);
+}
+
+.hover-slide:hover .card-inner {
+  transform: translateY(0);
+}
+
+/* Underline expand */
+.hover-underline {
+  position: relative;
+  padding-bottom: 4px;
+  color: var(--primary);
+  cursor: default;
+}
+
+.hover-underline::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width var(--transition-normal);
+}
+
+.hover-underline:hover::after {
+  width: 100%;
+}
+
+/* 3D Tilt */
+.hover-tilt {
+  transition: transform var(--transition-normal);
+}
+
+.hover-tilt:hover {
+  transform: perspective(400px) rotateX(8deg) rotateY(-8deg);
+}
+
+.hover-grow {
+  transition: transform var(--transition-normal);
+}
+
+.hover-grow:hover {
+  transform: scale(1.12);
+}
+
+/* Border draw - rskworld.in */
+.hover-border-draw {
+  position: relative;
+  background: transparent !important;
+}
+
+.hover-border-draw::before,
+.hover-border-draw::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.hover-border-draw::before {
+  top: 0;
+  left: 0;
+}
+
+.hover-border-draw::after {
+  bottom: 0;
+  right: 0;
+}
+
+.hover-border-draw:hover::before,
+.hover-border-draw:hover::after {
+  width: 100%;
+}
+
+.hover-skew {
+  transition: transform var(--transition-normal);
+}
+
+.hover-skew:hover {
+  transform: skewX(-6deg) skewY(2deg);
+}
+
+.hover-blur .card-inner {
+  transition: filter 0.35s ease;
+}
+
+.hover-blur:hover .card-inner {
+  filter: blur(2px);
+}
+
+.hover-blur:hover {
+  filter: none;
+}
+
+/* ========== Keyframe Animations - Molla Samser ========== */
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.bounce-box {
+  width: 36px;
+  height: 36px;
+  background: var(--primary);
+  border-radius: 8px;
+  animation: bounce 1.2s ease-in-out infinite;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+.shake-box {
+  width: 36px;
+  height: 36px;
+  background: #f59e0b;
+  border-radius: 8px;
+  animation: shake 0.8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float-box {
+  width: 36px;
+  height: 36px;
+  background: #10b981;
+  border-radius: 50%;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes pulseBox {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.85;
+  }
+}
+
+.pulse-box {
+  width: 36px;
+  height: 36px;
+  background: var(--accent);
+  border-radius: 8px;
+  animation: pulseBox 1.5s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade-in-box {
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  animation: fadeIn 1.5s ease-out infinite alternate;
+}
+
+@keyframes rotate360 {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-box {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--primary);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: rotate360 1s linear infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.2);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.2);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+
+.heartbeat-box {
+  width: 28px;
+  height: 28px;
+  background: #ef4444;
+  border-radius: 50%;
+  animation: heartbeat 1.2s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-box {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  animation: slideIn 1.5s ease-out infinite alternate;
+}
+
+@keyframes swing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+}
+
+.swing-box {
+  width: 24px;
+  height: 36px;
+  background: var(--primary);
+  border-radius: 4px;
+  transform-origin: top center;
+  animation: swing 1s ease-in-out infinite;
+}
+
+@keyframes wobble {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-5px) rotate(-5deg);
+  }
+  75% {
+    transform: translateX(5px) rotate(5deg);
+  }
+}
+
+.wobble-box {
+  width: 36px;
+  height: 28px;
+  background: #10b981;
+  border-radius: 6px;
+  animation: wobble 0.8s ease-in-out infinite;
+}
+
+@keyframes elastic {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.25); }
+  50% { transform: scale(0.9); }
+  70% { transform: scale(1.1); }
+}
+
+.elastic-box {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  animation: elastic 1.5s ease-in-out infinite;
+}
+
+/* ========== Transitions - rskworld.in 2026 ========== */
+.transition-color .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary);
+  border-radius: 8px;
+  transition: background var(--transition-normal);
+}
+
+.transition-color:hover .card-inner {
+  background: var(--accent);
+}
+
+.transition-width .card-inner {
+  height: 24px;
+  width: 80px;
+  background: var(--primary);
+  border-radius: 6px;
+  transition: width var(--transition-normal);
+}
+
+.transition-width:hover .card-inner {
+  width: 140px;
+}
+
+.transition-transform .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary-dark);
+  border-radius: 8px;
+  transition: transform var(--transition-normal);
+}
+
+.transition-transform:hover .card-inner {
+  transform: skewX(-5deg) scale(1.05);
+}
+
+.transition-opacity .card-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--accent);
+  border-radius: 8px;
+  transition: opacity var(--transition-normal);
+}
+
+.transition-opacity:hover .card-inner {
+  opacity: 0.5;
+}
+
+.transition-radius .card-inner,
+.transition-radius .transition-inner {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary);
+  border-radius: 8px;
+  transition: border-radius 0.35s ease;
+  color: #fff;
+}
+
+.transition-radius:hover .card-inner,
+.transition-radius:hover .transition-inner {
+  border-radius: 24px;
+}
+
+/* ========== Visual Effects - Author: Molla Samser ========== */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-shift .card-inner {
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  background: linear-gradient(
+    270deg,
+    var(--primary),
+    var(--accent),
+    #ec4899,
+    var(--primary)
+  );
+  background-size: 300% 300%;
+  animation: gradientMove 4s ease infinite;
+}
+
+.border-glow {
+  position: relative;
+  transition: box-shadow var(--transition-normal);
+}
+
+.border-glow::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: calc(var(--radius) + 2px);
+  padding: 2px;
+  background: linear-gradient(45deg, var(--primary), var(--accent), var(--primary));
+  background-size: 200% 200%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: gradientMove 3s ease infinite;
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.border-glow:hover::before {
+  opacity: 1;
+}
+
+/* Flip card - pure CSS - rskworld.in */
+.flip-card {
+  perspective: 1000px;
+  padding: 0;
+  min-height: 140px;
+}
+
+.flip-card .flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.flip-front {
+  background: var(--primary);
+  color: #fff;
+}
+
+.flip-back {
+  background: var(--accent);
+  color: #fff;
+  transform: rotateY(180deg);
+}
+
+.flip-card > p {
+  margin-top: 0.75rem;
+}
+
+/* Ripple effect on hover */
+.ripple-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-effect .card-inner::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+  transform: translate(-50%, -50%) scale(0);
+  border-radius: 50%;
+  transition: transform 0.5s ease;
+}
+
+.ripple-effect:hover .card-inner::after {
+  transform: translate(-50%, -50%) scale(2);
+}
+
+.ripple-effect .card-inner {
+  position: relative;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+  border-radius: 8px;
+}
+
+/* Shine sweep - rskworld.in */
+.shine-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-sweep .card-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.shine-sweep::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.shine-sweep:hover::after {
+  left: 100%;
+}
+
+/* Progress bar - CSS only */
+@keyframes progressFill {
+  0% {
+    width: 0%;
+  }
+  70% {
+    width: 100%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.progress-bar-css {
+  width: 120px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 4px;
+  animation: progressFill 2s ease-in-out infinite;
+}
+
+/* Tooltip - pure CSS - rskworld.in */
+.tooltip-css {
+  position: relative;
+  cursor: default;
+  color: var(--primary);
+  padding: 0.25rem 0.5rem;
+}
+
+.tooltip-css::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-6px);
+  padding: 0.4rem 0.75rem;
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s, transform 0.2s;
+}
+
+.tooltip-css:hover::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(-4px);
+}
+
+/* Neon box */
+.neon-box {
+  padding: 0.5rem 1rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary), 0 0 40px var(--primary);
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(14, 165, 233, 0.5), inset 0 0 10px rgba(14, 165, 233, 0.1);
+}
+
+/* ========== Animated Buttons - rskworld.in 2026 ========== */
+.btn-anim {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  background: var(--primary);
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+.btn-anim:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Fill left */
+.btn-fill-left::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.35s ease;
+  z-index: 0;
+}
+
+.btn-fill-left:hover::before {
+  width: 100%;
+}
+
+.btn-fill-left span,
+.btn-fill-left {
+  position: relative;
+  z-index: 1;
+}
+
+/* Shine button */
+@keyframes btnShine {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transition: none;
+}
+
+.btn-shine:hover::after {
+  animation: btnShine 0.6s ease;
+}
+
+/* Bounce */
+.btn-bounce {
+  transition: transform 0.2s ease;
+}
+
+.btn-bounce:hover {
+  transform: translateY(-4px);
+}
+
+.btn-bounce:active {
+  transform: translateY(0);
+}
+
+/* Border slide */
+.btn-border-slide {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn-border-slide::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: var(--primary);
+  transition: height 0.3s ease;
+  z-index: -1;
+}
+
+.btn-border-slide:hover {
+  color: #fff;
+}
+
+.btn-border-slide:hover::before {
+  height: 100%;
+}
+
+.btn-scale {
+  transition: transform 0.2s ease;
+}
+
+.btn-scale:hover {
+  transform: scale(1.08);
+}
+
+.btn-scale:active {
+  transform: scale(0.98);
+}
+
+.btn-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background-size: 200% 200%;
+  transition: background-position 0.4s ease;
+}
+
+.btn-gradient:hover {
+  background-position: 100% 0;
+}
+
+/* ========== Text Effects - Molla Samser | rskworld.in ========== */
+.text-gradient {
+  font-weight: 700;
+  font-size: 1.25rem;
+  background: linear-gradient(90deg, var(--primary), var(--accent), #ec4899);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientMove 3s linear infinite;
+}
+
+.typing-cursor {
+  border-right: 3px solid var(--primary);
+  padding-right: 4px;
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.text-glow {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text);
+  text-shadow: 0 0 10px var(--primary), 0 0 20px var(--primary);
+}
+
+.text-spacing {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: letter-spacing 0.3s ease;
+}
+
+.text-spacing:hover {
+  letter-spacing: 0.2em;
+}
+
+@keyframes textShadowPulse {
+  0%, 100% {
+    text-shadow: 0 0 8px var(--primary), 0 0 16px var(--primary);
+  }
+  50% {
+    text-shadow: 0 0 16px var(--accent), 0 0 32px var(--accent);
+  }
+}
+
+.text-shadow-pulse {
+  font-weight: 700;
+  color: var(--text);
+  animation: textShadowPulse 1.5s ease-in-out infinite;
+}
+
+.text-underline-center {
+  position: relative;
+  padding-bottom: 4px;
+  color: var(--primary);
+  cursor: default;
+}
+
+.text-underline-center::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.text-underline-center:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* ========== Advanced - 3D, clip-path, glass, glitch - rskworld.in 2026 ========== */
+
+/* 3D Card Flip */
+.card-3d {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 140px;
+}
+
+.card-3d-inner {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  transition: transform 0.7s;
+  transform-style: preserve-3d;
+}
+
+.card-3d:hover .card-3d-inner {
+  transform: rotateY(180deg);
+}
+
+.card-3d-front,
+.card-3d-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card-3d-front {
+  background: var(--primary);
+}
+
+.card-3d-back {
+  background: var(--accent);
+  transform: rotateY(180deg);
+}
+
+/* Clip-path reveal */
+.clip-reveal {
+  overflow: hidden;
+}
+
+.clip-reveal-inner {
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  border-radius: var(--radius);
+  clip-path: circle(0% at 50% 50%);
+  transition: clip-path 0.5s ease;
+}
+
+.clip-reveal:hover .clip-reveal-inner {
+  clip-path: circle(150% at 50% 50%);
+}
+
+/* Glassmorphism */
+.demo-preview-glass {
+  background: linear-gradient(135deg, #1e3a5f 0%, #334155 100%);
+  border-radius: 8px;
+}
+
+.glass-card {
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Staggered list */
+@keyframes staggerIn {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.stagger-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stagger-list li {
+  padding: 0.35rem 0;
+  padding-left: 0.5rem;
+  border-left: 3px solid var(--primary);
+  margin-bottom: 0.25rem;
+  opacity: 0;
+  animation: staggerIn 0.4s ease forwards;
+}
+
+.stagger-list li:nth-child(1) { animation-delay: 0.1s; }
+.stagger-list li:nth-child(2) { animation-delay: 0.25s; }
+.stagger-list li:nth-child(3) { animation-delay: 0.4s; }
+
+/* Morphing blob */
+@keyframes morphBlob {
+  0%, 100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    transform: scale(1);
+  }
+  25% {
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+  }
+  50% {
+    border-radius: 50% 60% 30% 60% / 30% 60% 70% 40%;
+    transform: scale(1.05);
+  }
+  75% {
+    border-radius: 60% 40% 60% 30% / 70% 30% 50% 60%;
+  }
+}
+
+.morph-blob {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  animation: morphBlob 4s ease-in-out infinite;
+}
+
+/* Text glitch */
+@keyframes glitch {
+  0% {
+    text-shadow: 0.05em 0 0 rgba(255, 0, 0, 0.7), -0.05em -0.025em 0 rgba(0, 255, 255, 0.7);
+    transform: translate(0);
+  }
+  14% {
+    text-shadow: 0.05em 0 0 rgba(255, 0, 0, 0.7), -0.05em -0.025em 0 rgba(0, 255, 255, 0.7);
+    transform: translate(-0.025em, 0.025em);
+  }
+  15% {
+    text-shadow: -0.05em -0.025em 0 rgba(255, 0, 0, 0.7), 0.025em 0.025em 0 rgba(0, 255, 255, 0.7);
+    transform: translate(0.025em, -0.025em);
+  }
+  49% {
+    text-shadow: -0.05em -0.025em 0 rgba(255, 0, 0, 0.7), 0.025em 0.025em 0 rgba(0, 255, 255, 0.7);
+    transform: translate(0.025em, -0.025em);
+  }
+  50% {
+    text-shadow: 0.025em 0.025em 0 rgba(255, 0, 0, 0.7), -0.05em 0 0 rgba(0, 255, 255, 0.7);
+    transform: translate(-0.025em, 0.025em);
+  }
+  99% {
+    text-shadow: 0.025em 0.025em 0 rgba(255, 0, 0, 0.7), -0.05em 0 0 rgba(0, 255, 255, 0.7);
+    transform: translate(-0.025em, 0.025em);
+  }
+  100% {
+    text-shadow: -0.025em 0 0 rgba(255, 0, 0, 0.7), 0.025em -0.025em 0 rgba(0, 255, 255, 0.7);
+    transform: translate(0);
+  }
+}
+
+.text-glitch {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text);
+  animation: glitch 3s infinite;
+}
+
+/* Conic spinner */
+@keyframes conicSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.conic-spinner {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent, var(--primary), var(--accent), transparent);
+  animation: conicSpin 0.9s linear infinite;
+}
+
+/* Rotating gradient border */
+@keyframes rotateBorder {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating-border {
+  position: relative;
+  width: 100%;
+  max-width: 120px;
+  padding: 2px;
+  border-radius: var(--radius);
+}
+
+.rotating-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(from 0deg, var(--primary), var(--accent), #ec4899, var(--primary));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: rotateBorder 2s linear infinite;
+}
+
+.rotating-border span {
+  display: block;
+  padding: 0.6rem 1rem;
+  background: var(--bg-card);
+  border-radius: calc(var(--radius) - 2px);
+  color: var(--text);
+  font-weight: 600;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* CSS Accordion */
+.demo-preview-accordion {
+  align-items: flex-start;
+  min-height: 60px;
+}
+
+.accordion-css {
+  width: 100%;
+  max-width: 200px;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.accordion-css summary {
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary);
+  list-style: none;
+  transition: background 0.2s;
+}
+
+.accordion-css summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-css summary::after {
+  content: '+';
+  float: right;
+  transition: transform 0.3s;
+}
+
+.accordion-css[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.accordion-css summary:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.accordion-css p {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* ========== Interactive - Click to animate (uses app.js) - rskworld.in ========== */
+.click-bounce,
+.click-shake,
+.click-pulse {
+  padding: 0.75rem 1.25rem;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+@keyframes clickBounce {
+  0%, 100% { transform: scale(1); }
+  30% { transform: scale(1.2); }
+  50% { transform: scale(0.95); }
+  70% { transform: scale(1.05); }
+}
+
+.click-bounce.run-once {
+  animation: clickBounce 0.8s ease;
+}
+
+@keyframes clickShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.click-shake.run-once {
+  animation: clickShake 0.6s ease;
+}
+
+@keyframes clickPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.5); }
+  50% { transform: scale(1.08); box-shadow: 0 0 0 12px rgba(14, 165, 233, 0); }
+}
+
+.click-pulse.run-once {
+  animation: clickPulse 0.7s ease;
+}
+
+/* ========== Footer - rskworld.in 2026 ========== */
+.site-footer {
+  background: var(--bg-card);
+  padding: 2rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin-bottom: 0.5rem;
+}
+
+.site-footer a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ========== Responsive Design - Molla Samser | rskworld.in ========== */
+@media (max-width: 768px) {
+  .animation-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .demo-row {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-code code {
+    font-size: 0.75rem;
+  }
+
+  .card {
+    min-height: 140px;
+    padding: 1.25rem;
+  }
+
+  .main-content {
+    padding: 2rem 0;
+  }
+
+  .gallery-section {
+    margin-bottom: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .animation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-nav {
+    gap: 0.35rem;
+  }
+
+  .quick-nav a {
+    padding: 0.3rem 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .site-header {
+    padding: 1.5rem 0;
+  }
+
+  .site-footer {
+    padding: 1.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .back-to-top {
+    bottom: 1rem;
+    right: 1rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.1rem;
+  }
+}
